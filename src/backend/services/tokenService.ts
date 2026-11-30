@@ -13,7 +13,7 @@ export interface TokenData {
 
 // Function to generate a random token
 export function generateToken(): string {
-  return crypto.randomBytes(5).toString('hex');
+  return crypto.randomBytes(3).toString('hex').slice(0, 5);
 }
 
 // Function to create a new token
