@@ -12,8 +12,8 @@ export interface TokenData {
 }
 
 // Function to generate a random token
-export function generateToken(length: number = 32): string {
-  return crypto.randomBytes(length).toString('hex');
+export function generateToken(): string {
+  return crypto.randomBytes(5).toString('hex');
 }
 
 // Function to create a new token
